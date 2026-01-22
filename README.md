@@ -1,49 +1,34 @@
-# 🚗 API de Abastecimento com Detecção de Anomalias - V-Lab 2026
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║                                                                          ║
-║          API REST em FastAPI para Gerenciamento de Abastecimento         ║
-║                    de Frota com Detecção de Anomalias                    ║
-║                                                                          ║
-║                     ✨ V-LAB 2026 - DESAFIO CONCLUÍDO ✨                 ║
-║                                                                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-## 📋 Sobre o Projeto
+# API de Abastecimento com Detecção de Anomalias - V-Lab 2026
 
 Uma **API REST assíncrona em FastAPI** que gerencia abastecimento de frotas de veículos com detecção inteligente de anomalias em preços de combustível.
 
-### O que a API faz:
+## O que a API faz
 
-✅ **Registra abastecimentos** - Data, hora, preço, volume, CPF do motorista  
-✅ **Valida CPF** - Validação real com `validate-docbr`  
-✅ **Detecta anomalias** - Marca como suspeito se preço está 25% acima da média histórica do motorista  
-✅ **Oferece filtros** - Por tipo de combustível, data, motorista  
-✅ **Pagina resultados** - Paginação com page/size  
-✅ **Autenticação** - API Key para criação de registros  
-✅ **Health check** - Endpoint de status com informação de banco  
+- Registra abastecimentos com data, hora, preço, volume e CPF do motorista
+- Valida CPF com validate-docbr
+- Detecta anomalias: marca como suspeito se preço está 25% acima da média histórica
+- Oferece filtros por tipo de combustível, data e motorista
+- Paginação com parâmetros page/size
+- Autenticação via API Key para criar registros
+- Health check com informação de banco
 
----
-
-## 🎯 Features Principais
+## Features Principais
 
 | Feature | Status | Detalhe |
 |---------|--------|---------|
-| **Endpoints REST** | ✅ | 7 endpoints fully functional |
-| **Async/Await** | ✅ | End-to-end non-blocking |
-| **Type Hints** | ✅ | 100% de cobertura |
-| **Validação de Dados** | ✅ | Pydantic v2 com field validators |
-| **CPF Validation** | ✅ | validate-docbr library |
-| **Anomaly Detection** | ✅ | 25% acima da média histórica |
-| **Paginação** | ✅ | Query params: page, size |
-| **Filtros** | ✅ | tipo_combustivel, data_inicio, data_fim |
-| **Testes** | ✅ | 2/2 passando (100%) |
-| **Code Quality** | ✅ | Ruff + Black (0 errors) |
-| **Docker** | ✅ | Docker Compose com PostgreSQL |
-| **Migrations** | ✅ | Alembic versionadas |
-| **Documentação** | ✅ | 14+ arquivos Markdown |
+| Endpoints REST | Implementado | 7 endpoints |
+| Async/Await | Implementado | End-to-end non-blocking |
+| Type Hints | Implementado | 100% coverage |
+| Validação de Dados | Implementado | Pydantic v2 |
+| CPF Validation | Implementado | validate-docbr |
+| Detecção de Anomalias | Implementado | 25% threshold |
+| Paginação | Implementado | page, size params |
+| Filtros | Implementado | combustível, datas |
+| Testes | Implementado | 2/2 passando |
+| Code Quality | Implementado | Ruff + Black |
+| Docker | Implementado | Docker Compose |
+| Migrations | Implementado | Alembic |
+| Documentação | Implementado | 14+ arquivos |
 
 ---
 
@@ -67,9 +52,9 @@ curl http://localhost:8000/health
 ```
 
 **Serviços iniciados:**
-- 🐍 FastAPI: http://localhost:8000
-- 🐘 PostgreSQL: localhost:5432
-- 📚 API Docs: http://localhost:8000/docs
+- FastAPI: http://localhost:8000
+- PostgreSQL: localhost:5432
+- API Docs: http://localhost:8000/docs
 
 ---
 
@@ -294,10 +279,10 @@ tests/test_abastecimento.py::test_anomalia_25_porcento PASSED     [100%]
 
 ### Testes incluem
 
-✅ **CPF Validation** - Válidos e inválidos  
-✅ **Anomaly Detection** - 25% acima da média  
-✅ **Isolated Database** - SQLite em memória  
-✅ **Async/Await** - Non-blocking operations  
+- **CPF Validation** - Válidos e inválidos  
+- **Anomaly Detection** - 25% acima da média  
+- **Isolated Database** - SQLite em memória  
+- **Async/Await** - Non-blocking operations  
 
 ---
 
@@ -591,3 +576,5 @@ Projeto desenvolvido para V-Lab 2026 challenge.
 - 🐍 [SQLAlchemy Documentation](https://docs.sqlalchemy.org)
 - 📝 [Pydantic Documentation](https://docs.pydantic.dev)
 - 🐳 [Docker Documentation](https://docs.docker.com)
+
+
